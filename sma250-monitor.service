@@ -1,5 +1,5 @@
 [Unit]
-Description=SMA250 Monitor for MSCI World 
+Description=SMA Monitor for MSCI World and S&P 500
 After=network-online.target
 Wants=network-online.target
 

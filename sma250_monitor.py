@@ -61,7 +61,7 @@ INSTRUMENTS = [
 # ntfy-Konfiguration
 # Bei self-hosted ntfy: eigene URL eintragen, z.B. "https://ntfy.dein-domain.de"
 NTFY_SERVER = "https://ntfy.sh"
-NTFY_TOPIC = "sma-monitor-DEIN-GEHEIMER-STRING"  # unbedingt anpassen!
+NTFY_TOPIC = "DEIN_SECRET"  # unbedingt anpassen!
 NTFY_TOKEN = ""  # nur bei Auth nötig, sonst leer lassen
  
 # Datenabruf
@@ -74,7 +74,7 @@ FETCH_PERIOD = "2y"
 HISTORY_BUFFER = 10
  
 # Persistenz: je Index state_<key>.json und history_<key>.csv
-DATA_DIR = Path("/var/lib/sma200-monitor")
+DATA_DIR = Path("/var/lib/sma250-monitor")  # muss zu ReadWritePaths im systemd-Service passen
  
 # Migration aus der Einzel-Index-Version: state.json/history.csv gehörten zu diesem Key
 # und werden beim ersten Lauf umbenannt, damit keine neue Aufbauphase nötig ist.
